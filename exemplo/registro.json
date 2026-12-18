@@ -1,0 +1,35 @@
+{
+  "name": "SN 2026exemplo (fictional)",
+  "observations": [
+    {
+      "day": 0,
+      "mag": 19.1,
+      "band": "V"
+    },
+    {
+      "day": 3,
+      "mag": 16.2,
+      "band": "V"
+    },
+    {
+      "day": 7,
+      "mag": 14.8,
+      "band": "V"
+    },
+    {
+      "day": 10,
+      "mag": 14.5,
+      "band": "V"
+    },
+    {
+      "day": 20,
+      "mag": 15.4,
+      "band": "V"
+    },
+    {
+      "day": 40,
+      "mag": 16.9,
+      "band": "V"
+    }
+  ]
+}
