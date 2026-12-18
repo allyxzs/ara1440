@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="logo">
+<defs><radialGradient id="g" cx="35%" cy="30%"><stop offset="0%" stop-color="#fca5a5"/><stop offset="100%" stop-color="#0b1020"/></radialGradient></defs>
+<rect x="4" y="4" width="112" height="112" rx="28" fill="#0b1020" stroke="#fca5a5" stroke-width="3"/>
+<circle cx="60" cy="60" r="40" fill="url(#g)" opacity="0.85"/>
+<polyline points="24,84 44,80 58,34 68,52 96,70" fill="none" stroke="#fca5a5" stroke-width="6" stroke-linejoin="round"/><circle cx="58" cy="34" r="7" fill="#fff"/>
+</svg>
